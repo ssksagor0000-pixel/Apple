@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.1.0",
+    "@remixicon/react": "^4.8.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
