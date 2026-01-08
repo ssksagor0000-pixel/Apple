@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+/* Navbar Section */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin: 50px 150px;
+  font-family: 'Poppins' sans-serif;
+}
+
+.Hot-Gadgets{
+  font-size: 24px;
+  font-weight: bold;  
+}
+
+.Sign-Up {
+  font-size: 20px;
+  background-color: #0D6EFD;
+  color: #FFFFFF;
+  padding: 0px 30px;
+  border: none;
+  border-radius: 8px;
+  height: 45px;
+}
+
+.Apple-Iphone {
+  justify-content: center;
+  align-items: center;
+  height: 238px;
+  width: 769px;
+  text-align: center;
+  margin: 50px 280px;
+
+}
+
+.iphone {
+  font-size: 65px;
+  font-weight: bold;
+}
+
+.Apple-Iphone p {
+  font-size: 18px;
+  color: #706F6F;
+}
+
+.Buy-Now {
+  font-size: 20px;
+  background-color: #0D6EFD;
+  color: #FFFFFF;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 8px;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image .image-1 {
+  height: 450px;
+  margin-top: 7.4rem;
+}
+
+.image .image-2 {
+  height: 600px;
+}
+
+.image .image-3 {
+  height: 450px;
+  margin-top: 7.4rem;
+}
+
+/* Model Section */
+.Search {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.Search h1 {
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.input-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-button input {
+  width: 550px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-bottom-left-radius: 8px;
+  border-top-left-radius: 8px;
+  background-color: #100F0F0D;
+  border: none;
+}
+
+.input-button button {
+  padding: 8px;
+  width: 100px;
+  font-size: 20px;
+  background-color: #0D6EFD;
+  border-radius: 8px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border: none;
+  color: #FFFFFF;
+  outline: none;
+}
+
+input:focus {
+  border: none;
+  outline: none;
+}
+
+/*  Model */
+.model {
+  margin-top: 45px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr
+  );
+  
+}
+
+
+
+.Images-1 {
+  background-color: blue;
+  margin: 25px;
+  border-radius: 8px;
+  width: 314px;
+  height: 300px;
+}
+
+.Images-1 img {
+  /* height: 213px;
+  width: 214px; */
+  margin: 41px;
+  margin-left: 50px;
+}
+
+.model-text {
+  text-align: center;
+}
+
+.model-text h1{
+  font-size: 25px;
+}
+
+.model-text p {
+  color: #706F6F;
+  font-size: 18px;
+}
+
+.model-text span {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.model-text button {
+  background-color: #0D6EFD;
+  color: #FFFFFF;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  padding: 10px 25px;
+  margin-top: 15px ;
+}
+
+
+.model-image {
+  background-color: #FFFFFF;
+  border: 0.5px solid #CFCFCF;
+  border-radius: 8px;
+  margin-left: 70px;
+  height: 595px;
+  width: 364px;
+  margin-top: 30px;
+  
+  
+}
+
+.Show-All {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.Show-All button {
+  background-color: #0D6EFD;
+  color: #FFFFFF;
+  font-size: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  padding: 15px 30px;
+  margin-top: 50px;
+  
+}
+
+
+/*  Tablet (max-width: 1024px)  */
+@media (max-width: 1024px) {
+
+  .navbar {
+    margin: 30px 50px;
+    display: flex;
+  }
+
+  .Sign-Up {
+    font-size: 16px;
+  }
+
+  .Apple-Iphone {
+    width: 90%;
+    margin: 40px auto;
+  }
+
+  .iphone {
+    font-size: 48px;
+  }
+
+  .image .image-2 {
+    height: 480px;
+  }
+
+  .image .image-1,
+  .image .image-3 {
+    height: 360px;
+    margin-top: 5rem;
+  }
+
+  .input-button input {
+    width: 400px;
+  }
+}
+
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px;
+  }
+
+  .Hot-Gadgets {
+    font-size: 22px;
+  }
+
+  .Sign-Up {
+    width: 120px;
+    height: 40px;
+  }
+
+  .Apple-Iphone {
+    width: 95%;
+    margin: 30px auto;
+  }
+
+  .iphone {
+    font-size: 36px;
+  }
+
+  .Apple-Iphone p {
+    font-size: 16px;
+  }
+
+  .image {
+    flex-direction: column;
+  }
+
+  .image img {
+    height: 320px !important;
+    margin-top: 20px !important;
+  }
+
+  .input-button {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .input-button input {
+    width: 90%;
+    border-radius: 8px;
+  }
+
+  .input-button button {
+    width: 140px;
+    border-radius: 8px;
+  }
+}
+
+
+/*  Small Mobile (max-width: 480px)  */
+@media (max-width: 480px) {
+
+  .iphone {
+    font-size: 28px;
+  }
+
+  .Search h1 {
+    font-size: 26px;
+  }
+
+  .Buy-Now {
+    font-size: 16px;
+    padding: 8px 20px;
+  }
+
+  .image img {
+    height: 260px ;
+  }
+}
+
+
+
+/* Footer Section */
